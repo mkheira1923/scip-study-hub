@@ -161,6 +161,98 @@
     "logs": [
       "EIC Administration Guide, Application Logs and Audit Logs pp. 20, 2430–2431",
       "https://docs.saviyntcloud.com/"
+    ],
+    "followup-306": [
+      "Saviynt v2022 Release Wrap Up (application discovery and onboarding)",
+      "https://saviynt.com/blog/saviynt-2022-release-wrap-up"
+    ],
+    "followup-307": [
+      "Saviynt Exchange: Hydden Discovery (partner integration example, not native ServiceNow discovery)",
+      "https://exchange.saviynt.com/products/hydden-discovery-upstream-identity-discovery-and-data-integrity-for-saviynt"
+    ],
+    "followup-308": [
+      "February 2026 EIC Administration Guide, Application Onboarding pp. 760–762, 795–797",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-309": [
+      "Saviynt Streamlined Application Onboarding solution guide, p. 1 (published design; release-dependent)",
+      "https://saviynt.com/hubfs/Solution%20Briefs/Streamlined%20Application%20Onboarding.pdf?hsLang=es"
+    ],
+    "followup-310": [
+      "Saviynt Streamlined Application Onboarding solution guide, p. 1 (published design; release-dependent)",
+      "https://saviynt.com/hubfs/Solution%20Briefs/Streamlined%20Application%20Onboarding.pdf?hsLang=es"
+    ],
+    "followup-311": [
+      "Saviynt Streamlined Application Onboarding solution guide, p. 1 (published design; release-dependent)",
+      "https://saviynt.com/hubfs/Solution%20Briefs/Streamlined%20Application%20Onboarding.pdf?hsLang=es"
+    ],
+    "followup-312": [
+      "February 2026 EIC Administration Guide, Application Onboarding pp. 760–762, 795–797",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-313": [
+      "Saviynt Integration and Onboarding Agent solution guide, p. 1",
+      "https://saviynt.com/hubfs/Editorial%20Content/Solution%20Briefs/Integration%20and%20Onboarding%20Agent.pdf?hsLang=en-gb"
+    ],
+    "followup-314": [
+      "Saviynt Integration and Onboarding Agent solution guide, p. 1",
+      "https://saviynt.com/hubfs/Editorial%20Content/Solution%20Briefs/Integration%20and%20Onboarding%20Agent.pdf?hsLang=en-gb"
+    ],
+    "followup-315": [
+      "February 2026 EIC Administration Guide, SAV Roles pp. 2669–2670, 2707–2708, 2714–2716",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-316": [
+      "February 2026 EIC Administration Guide, SAV Roles pp. 2669–2670, 2707–2708, 2714–2716",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-317": [
+      "Saviynt Exchange: SAP HR connector",
+      "https://exchange.saviynt.com/products/sap-hr"
+    ],
+    "followup-318": [
+      "Saviynt Exchange: SuccessFactors connector",
+      "https://exchange.saviynt.com/products/successfactors"
+    ],
+    "followup-319": [
+      "Saviynt Exchange: Microsoft Entra ID connector",
+      "https://exchange.saviynt.com/products/entraid"
+    ],
+    "followup-320": [
+      "February 2026 EIC Administration Guide, Job Control Panel pp. 2904–2906, 2910, 2940–2941",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-321": [
+      "February 2026 EIC Administration Guide, Tasks p. 3077; Security Systems pp. 97–98; Global Configuration pp. 1458–1459",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-322": [
+      "February 2026 EIC Administration Guide, Tasks p. 3077; Security Systems pp. 97–98; Global Configuration pp. 1458–1459",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-323": [
+      "February 2026 EIC Administration Guide, Application Onboarding pp. 834–835; Identity Repository pp. 96–97, 131",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-324": [
+      "February 2026 EIC Administration Guide, EIC Configuration pp. 1457–1458",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-325": [
+      "February 2026 EIC Administration Guide, Analytics pp. 4862, 4945–4946, 4970–4971",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-326": [
+      "February 2026 EIC Administration Guide, Analytics pp. 4862, 4945–4946, 4970–4971",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-327": [
+      "February 2026 EIC Administration Guide, Policies pp. 1277–1278",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "followup-328": [
+      "Saviynt: Analytics, AI, Automation and Abstraction",
+      "https://saviynt.com/blog/analytics-ai-automation-and-abstraction-pioneering-the-next-chapter-in-identity-security/"
     ]
   },
   "outline": [
@@ -1815,11 +1907,326 @@
       "Transport migrates supported configuration; user mappings and import approval depend on the documented conditions.",
       "transport",
       "sc"
+    ],
+    [
+      "4.2",
+      "Why does application discovery matter before governance onboarding?",
+      "It identifies applications that might otherwise remain outside the governed inventory",
+      [
+        "It guarantees every access request is approved",
+        "It automatically replaces the HR identity source",
+        "It proves every imported account has an owner"
+      ],
+      "Discovery improves visibility into applications needing governance. Identification is not the same as completed integration or validated access.",
+      "followup-306",
+      "mc"
+    ],
+    [
+      "4.2",
+      "Which two statements describe the discovery-to-governance flow in the Hydden integration example?",
+      [
+        "Discovery supplies application, account and entitlement data to Saviynt",
+        "Saviynt applies governance processes to the supplied data"
+      ],
+      [
+        "The discovery service replaces every Saviynt policy",
+        "Discovery alone completes all target provisioning"
+      ],
+      "This is a specific Exchange integration example illustrating the distinction between discovering data and governing access. It is not a description of native ServiceNow discovery.",
+      "followup-307",
+      "sc"
+    ],
+    [
+      "4.3",
+      "In the documented application-type enrollment flow, does an administrator have to manually create every security system, endpoint and connection before onboarding?",
+      "False",
+      [
+        "True"
+      ],
+      "The application type can create those objects in the background during enrollment. Manual object creation remains a separate onboarding approach.",
+      "followup-308",
+      "tf"
+    ],
+    [
+      "4.3",
+      "In Saviynt's published onboarding solution guide, which mode uses recommended settings for selected features after basic details are supplied?",
+      "Rapid Onboarding",
+      [
+        "Assisted Onboarding",
+        "Advanced Mode",
+        "Transport Import"
+      ],
+      "Rapid is the streamlined mode in the published design. Do not assume exact screen labels or defaults are identical across releases.",
+      "followup-309",
+      "mc"
+    ],
+    [
+      "4.3",
+      "In the documented enrollment flow, which mode provides guided step-by-step configuration of selected features?",
+      "Assisted Mode",
+      [
+        "Rapid Mode",
+        "Advanced Mode",
+        "Data Analyzer"
+      ],
+      "Assisted provides guided configuration; advanced allows broader configuration adjustments. This reflects the documented onboarding design.",
+      "followup-310",
+      "mc"
+    ],
+    [
+      "4.3",
+      "Which mode in the published application onboarding design lets an administrator adjust all configuration settings after enrollment?",
+      "Advanced Mode",
+      [
+        "Rapid Mode",
+        "Assisted Mode",
+        "Discovery Mode"
+      ],
+      "Advanced mode exposes detailed settings for already enrolled applications in the referenced solution guide.",
+      "followup-311",
+      "mc"
+    ],
+    [
+      "4.3",
+      "An application is enrolled with a basic set of features. Which statement is supported by the administration guide?",
+      "Additional features can be configured after enrollment",
+      [
+        "All selected settings become permanently immutable",
+        "A new endpoint must be created for every added feature",
+        "The application must always be deleted and enrolled again"
+      ],
+      "The documented enrollment flow supports selecting features later and making additional changes in the catalog.",
+      "followup-312",
+      "mc"
+    ],
+    [
+      "4.5",
+      "What distinguishes Saviynt's documented computer-using Integration and Onboarding Agent from a traditional API-only connector?",
+      "It can interact with supported web application interfaces using natural-language-driven actions",
+      [
+        "It requires a SCIM endpoint for every interaction",
+        "It only imports HR data from flat files",
+        "It grants access without any governance workflow"
+      ],
+      "The solution guide describes a computer-using agent that understands and interacts with application interfaces. Exact credentials, supported flows and configuration remain tenant-specific.",
+      "followup-313",
+      "mc"
+    ],
+    [
+      "4.5",
+      "Why is the Integration Agent useful for certifications of formerly disconnected applications?",
+      "It can perform supported target changes resulting from review decisions",
+      [
+        "It makes every certification decision unnecessary",
+        "It guarantees that all access is appropriate",
+        "It prevents recording access changes"
+      ],
+      "Saviynt describes the agent carrying out actions that formerly required manual fulfillment, while retaining audit information.",
+      "followup-314",
+      "mc"
+    ],
+    [
+      "2.4",
+      "What are the two documented ways to create a custom SAV role?",
+      [
+        "Clone an existing SAV role",
+        "Create a role from scratch"
+      ],
+      [
+        "Create an entitlement type to replace the SAV role",
+        "Run an application account import to create platform permissions"
+      ],
+      "The SAV Roles chapter supports cloning or creating a custom role from scratch. Review copied permissions because not all settings are cloned.",
+      "followup-315",
+      "mr"
+    ],
+    [
+      "2.5",
+      "The administration guide discusses multiple SAV roles per user. Which statement best reflects both capability and guidance?",
+      "Multiple SAV roles are supported, but the guide cautions against assigning several because outcomes may be unexpected",
+      [
+        "Assigning a second SAV role is technically impossible",
+        "Every SAV role automatically grants ROLE_ADMIN",
+        "The guide recommends giving all users multiple SAV roles"
+      ],
+      "Pages 2669–2670 describe combined roles; p. 2707 cautions against multiple assignments. Distinguish supported behavior from the recommended design.",
+      "followup-316",
+      "mc"
+    ],
+    [
+      "3.2",
+      "A customer uses SAP HR as its authoritative source. What is a documented connector capability?",
+      "Import user and organizational profile changes into EIC",
+      [
+        "Replace all target-account correlation",
+        "Create SAML trust certificates for every endpoint",
+        "Execute only certification campaigns"
+      ],
+      "The SAP HR integration supports lifecycle information and user reconciliation.",
+      "followup-317",
+      "mc"
+    ],
+    [
+      "3.2",
+      "Which user-import modes are listed for Saviynt's SuccessFactors connector?",
+      [
+        "Full User Import",
+        "Incremental User Import"
+      ],
+      [
+        "Only certification import",
+        "Only transport import"
+      ],
+      "The official connector capability list includes both full and incremental user imports. Connector capabilities are not identical across products.",
+      "followup-318",
+      "mr"
+    ],
+    [
+      "4.1",
+      "The Microsoft Entra ID connector lists groups and directory roles among supported entitlements.",
+      "True",
+      [
+        "False"
+      ],
+      "The official Exchange capability list includes AADGroups and DirectoryRole, as well as application roles and other entitlements.",
+      "followup-319",
+      "tf"
+    ],
+    [
+      "5.5",
+      "Which job performs provisioning and deprovisioning for pending application tasks in the documented job-control flow?",
+      "Provisioning Job (WSRETRYJOB)",
+      [
+        "UserImportJob",
+        "CampaignScheduleJob",
+        "RoleExportJob"
+      ],
+      "WSRETRY processes supported provisioning tasks and tracks completion. Target success should be verified rather than inferred from job status alone.",
+      "followup-320",
+      "mc"
+    ],
+    [
+      "5.5",
+      "When instant provisioning is configured for a supported task type, is running the regular WSRETRY job always required to complete it?",
+      "False",
+      [
+        "True"
+      ],
+      "The security system and global task configurations support instant provisioning for selected task types without the regular job. Availability depends on the configured integration.",
+      "followup-321",
+      "tf"
+    ],
+    [
+      "5.5",
+      "A task appears in Completed Tasks. Which statement is safest based on the Tasks chapter?",
+      "A task can be completed after successful target fulfillment or marked complete without provisioning",
+      [
+        "Every completed task independently proves the target state",
+        "Completed Tasks only contains unapproved requests",
+        "Completed Tasks cannot contain manually completed items"
+      ],
+      "The Tasks chapter distinguishes successful target provisioning from marking complete without provisioning. Verify target state and audit details when required.",
+      "followup-322",
+      "mc"
+    ],
+    [
+      "5.4",
+      "Which documented option can prevent requesting another account when an active account for the same endpoint already exists?",
+      "Disable new account request if account already exists",
+      [
+        "Enable rule retrofit",
+        "Enable SSO",
+        "Create Transport History"
+      ],
+      "The option can restrict an additional account request. The guide notes exceptions for service-account requests.",
+      "followup-323",
+      "mc"
+    ],
+    [
+      "5.5",
+      "Which documented job creates tasks for requests with future access or role start dates?",
+      "Create Task for Future Ent Role Requests (EnterpriseRoleManagementJob)",
+      [
+        "CampaignReminderJob",
+        "UserImportJob",
+        "RoleExportJob"
+      ],
+      "Future-start requests may wait for this job. A configured time window can expedite task creation for near-term start dates.",
+      "followup-324",
+      "mc"
+    ],
+    [
+      "8.3",
+      "In the documented analytics run options, how does Dry Run differ from Run Now?",
+      "Dry Run tests the control without storing results in run history; Run Now stores results",
+      [
+        "Both always create identical saved history",
+        "Dry Run permanently deletes the control",
+        "Run Now can never execute a query"
+      ],
+      "Dry Run is a test execution; Run Now runs the control with persisted history in the described UI.",
+      "followup-325",
+      "mc"
+    ],
+    [
+      "8.3",
+      "What does an Elasticsearch Data Query-based control do in the documented flow?",
+      "Query a selected Elasticsearch index containing previously available data",
+      [
+        "Directly change every user record",
+        "Configure SAML metadata",
+        "Replace the authoritative user-import job"
+      ],
+      "The Data Query-based control retrieves a subset of data from an existing Elasticsearch index with an Elasticsearch JSON query.",
+      "followup-326",
+      "mc"
+    ],
+    [
+      "6.3",
+      "A User Update Rule should trigger a review when a matching user has critical access. Which documented action supports this?",
+      "Launch Certification",
+      [
+        "Export Transport",
+        "Renew IdP Certificate",
+        "Run role mining"
+      ],
+      "The documented action supports launching certification for a user or a manager's campaign when the configured rule condition matches.",
+      "followup-327",
+      "mc"
+    ],
+    [
+      "5.7",
+      "Why can dynamically maintained peer groups improve recommendations compared with rigid static groups?",
+      "They can adapt as identity and access patterns change",
+      [
+        "They make every recommendation a mandatory approval",
+        "They eliminate the need for identity attributes",
+        "They ensure every user receives the same access"
+      ],
+      "Saviynt describes multidimensional peer grouping as a way to avoid stale recommendations from rigid groups. No precise job name is inferred.",
+      "followup-328",
+      "mc"
     ]
   ],
   "limitations": [
-    "Printed question counts sum to 83 although the guide states 70; no current official weighting is inferred.",
-    "Exact ServiceNow discovery steps, current enrollment-mode details, Integration Agent authentication/provisioning flow and recommendation job setup need current lab/documentation confirmation. They are not asserted as verified.",
-    "New items are original study questions grounded in the linked evidence; existing legacy questions are not all independently revalidated."
-  ]
+    "Printed section counts total 83 although the exam guide states 70; no official allocation inferred.",
+    "General enrollment and computer-using agent concepts are documented. Native ServiceNow discovery steps, exact agent authentication/provisioning workflow, disconnected enrollment details and recommendation job settings still require stronger current lab evidence.",
+    "Earlier material is supplemental and not fully independently revalidated."
+  ],
+  "followup": {
+    "date": "2026-12-09",
+    "added": 23,
+    "topics": [
+      "Application discovery",
+      "Enrollment modes",
+      "Agent capabilities",
+      "SAV role capability and caution",
+      "HR connector distinctions",
+      "Provisioning jobs and task state",
+      "Analytics",
+      "Lifecycle rules"
+    ],
+    "brandReference": "https://saviynt.com/hubfs/2026%20Identity%20Security%20Trends%20-%20Saviynt.pdf?hsLang=en",
+    "currentQuestions": 118
+  }
 }
