@@ -1,0 +1,1825 @@
+{
+  "date": "2026-12-09",
+  "guide": "https://saviynt.com/hubfs/Saviynt%20Certified%20IGA%20Professional%20%28SCIP%29%20Exam%20Preparation%20Guide%20-%202026%20Edition%20%284%29.pdf?hsLang=en",
+  "sources": {
+    "iga": [
+      "Saviynt IGA glossary",
+      "https://saviynt.com/glossary-listing/identity-governance-and-administration-iga"
+    ],
+    "igap": [
+      "Saviynt IGA product overview",
+      "https://saviynt.com/products/identity-governance-and-administration"
+    ],
+    "nhi": [
+      "Saviynt: governance of non-human identities",
+      "https://saviynt.com/blog/governing-non-human-ai-identities"
+    ],
+    "model": [
+      "EIC Administration Guide, Identity Repository pp. 256, 295–296",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "schema": [
+      "EIC Administration Guide, Analytics p. 4133; Data Analyzer pp. 2466–2468",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "sso": [
+      "EIC Administration Guide, SAML SSO pp. 2167–2171, 2215",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "okta": [
+      "Saviynt Exchange: Okta for SSO",
+      "https://exchange.saviynt.com/products/okta-for-sso"
+    ],
+    "cert": [
+      "EIC Administration Guide, Certificate Management pp. 2465–2466",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "sav": [
+      "EIC Administration Guide, SAV Roles pp. 2669–2670, 2705–2710, 2746–2748",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "user": [
+      "EIC Administration Guide, Job Control Panel pp. 2978–2980",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "csv": [
+      "EIC Administration Guide, User Management pp. 687–688",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "inc": [
+      "EIC Administration Guide, database user imports pp. 2975–2977",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "workday": [
+      "Saviynt Exchange: Workday connector",
+      "https://exchange.saviynt.com/products/workday?hsLang=en"
+    ],
+    "adp": [
+      "Saviynt Exchange: ADP connector",
+      "https://exchange.saviynt.com/products/adp"
+    ],
+    "import": [
+      "EIC Administration Guide, application import pp. 2848–2849, 2987–2988; account upload pp. 312–313",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "agent": [
+      "Saviynt Application Integration and Onboarding Agent",
+      "https://saviynt.com/products/app-onboarding"
+    ],
+    "custom": [
+      "Saviynt Exchange: Connector Framework",
+      "https://exchange.saviynt.com/products/saviynt-connector-framework?hsLang=en"
+    ],
+    "sn": [
+      "Saviynt Exchange: Saviynt App for ServiceNow",
+      "https://exchange.saviynt.com/products/saviynt-app-for-servicenow"
+    ],
+    "snmanaged": [
+      "Saviynt Exchange: ServiceNow as managed app",
+      "https://exchange.saviynt.com/products/service-now-as-managed-app"
+    ],
+    "request": [
+      "EIC Administration Guide, Access Requests pp. 3283–3284; application onboarding pp. 837–839",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "workflow": [
+      "Saviynt official access removal workflow example",
+      "https://github.com/Saviynt/SaviyntArtifacts/blob/main/Workflows/Access-Removal/README.md"
+    ],
+    "email": [
+      "EIC Administration Guide, Email Server Settings pp. 1872–1879, 1884–1885; Access Requests p. 3321",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "peer": [
+      "Saviynt Intelligence product overview",
+      "https://saviynt.com/intelligence"
+    ],
+    "recommend": [
+      "Saviynt Intelligent Recommendations for requesters and approvers",
+      "https://saviynt.com/blog/intelligent-recommendations-while-requesting-and-approving-access"
+    ],
+    "jit": [
+      "Saviynt Just-in-Time Access",
+      "https://saviynt.com/products/just-in-time-access"
+    ],
+    "jitblog": [
+      "Saviynt application-layer JIT access explanation",
+      "https://saviynt.com/blog/say-goodbye-to-just-in-case-access-its-time-for-just-in-time-access"
+    ],
+    "rules": [
+      "EIC Administration Guide, Policies pp. 1061–1062",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "trail": [
+      "EIC Administration Guide, Execution Trail pp. 1400–1402",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "retrofit": [
+      "EIC Administration Guide, rule retrofit pp. 1168–1170",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "campaigns": [
+      "EIC Administration Guide, Campaigns pp. 3572–3577",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "cjobs": [
+      "EIC Administration Guide, Campaign jobs pp. 2996–2997",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "trust": [
+      "Saviynt: Simplifying certifications with Intelligence",
+      "https://saviynt.com/blog/simplifying-certifications-with-intelligence"
+    ],
+    "trust2": [
+      "Saviynt Intelligence Suite announcement",
+      "https://saviynt.com/press-release/saviynt-unveils-its-cutting-edge-intelligence-suite-to-revolutionize-identity-security"
+    ],
+    "dup": [
+      "Saviynt Duplicate Identity Management solution brief",
+      "https://saviynt.com/hubfs/Solution%20Briefs/Duplicate%20Identity%20Management%20with%20Saviynt.pdf?hsLang=en"
+    ],
+    "mining": [
+      "Saviynt role mining and access lifecycle explanation",
+      "https://saviynt.com/blog/reduce-access-termination-and-succession-management-risk"
+    ],
+    "analyzer": [
+      "EIC Administration Guide, Data Analyzer pp. 2466–2468",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "analytics": [
+      "EIC Administration Guide, Analytics pp. 4133–4138, 4945–4946",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "posture": [
+      "Saviynt Next-Gen ISPM overview",
+      "https://saviynt.com/blog/saviynt-unveils-next-gen-ispm-a-new-era-in-identity-security"
+    ],
+    "transport": [
+      "EIC Administration Guide, Transport pp. 2512–2513, 2535–2538",
+      "https://docs.saviyntcloud.com/"
+    ],
+    "logs": [
+      "EIC Administration Guide, Application Logs and Audit Logs pp. 20, 2430–2431",
+      "https://docs.saviyntcloud.com/"
+    ]
+  },
+  "outline": [
+    [
+      "Getting Started with IGA",
+      15,
+      [
+        [
+          "Introduction to IGA",
+          [
+            "Importance of IGA",
+            "Human and non-human identities",
+            "Signs of successful IGA"
+          ],
+          [
+            "1.1"
+          ]
+        ],
+        [
+          "Architecture and database schema",
+          [
+            "Identity Cloud architecture",
+            "Database schema"
+          ],
+          [
+            "1.1",
+            "1.4"
+          ]
+        ],
+        [
+          "IGA terminology and building blocks",
+          [
+            "Core identity objects",
+            "Relationships between objects"
+          ],
+          [
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6"
+          ]
+        ],
+        [
+          "Application types and operations",
+          [
+            "Types of applications",
+            "Application operations"
+          ],
+          [
+            "1.3",
+            "1.4"
+          ]
+        ],
+        [
+          "Identity Cloud UI",
+          [
+            "Platform navigation"
+          ],
+          [
+            "1.1"
+          ]
+        ]
+      ]
+    ],
+    [
+      "Identity Cloud Building Blocks",
+      5,
+      [
+        [
+          "SSO authentication",
+          [
+            "Configure SSO"
+          ],
+          [
+            "1.1"
+          ]
+        ],
+        [
+          "Okta SSO",
+          [
+            "Configure Okta",
+            "Activate and verify SSO"
+          ],
+          [
+            "1.1"
+          ]
+        ],
+        [
+          "SAV role basics",
+          [
+            "Purpose of SAV roles",
+            "Out-of-the-box SAV roles"
+          ],
+          [
+            "1.6"
+          ]
+        ],
+        [
+          "Custom SAV roles",
+          [
+            "Creation",
+            "Feature access"
+          ],
+          [
+            "1.6"
+          ]
+        ],
+        [
+          "Assigning SAV roles",
+          [
+            "Assignment methods"
+          ],
+          [
+            "1.6"
+          ]
+        ],
+        [
+          "Certificate management",
+          [
+            "Upload and manage certificates"
+          ],
+          []
+        ]
+      ]
+    ],
+    [
+      "Identity Management – HRMS integration",
+      5,
+      [
+        [
+          "User import and creation",
+          [
+            "Import methods",
+            "Create users"
+          ],
+          [
+            "1.2"
+          ]
+        ],
+        [
+          "Connected user imports",
+          [
+            "Connected imports",
+            "Workday"
+          ],
+          [
+            "1.2"
+          ]
+        ],
+        [
+          "Disconnected user imports",
+          [
+            "Disconnected imports",
+            "CSV upload",
+            "Create users in UI"
+          ],
+          [
+            "1.2"
+          ]
+        ]
+      ]
+    ],
+    [
+      "Intelligent Application Onboarding",
+      15,
+      [
+        [
+          "Onboarding fundamentals",
+          [
+            "Application types",
+            "Provisioning and reconciliation",
+            "Onboarding process and methods"
+          ],
+          [
+            "1.3",
+            "1.4"
+          ]
+        ],
+        [
+          "Application discovery",
+          [
+            "Discovery-led onboarding",
+            "Integration",
+            "ServiceNow discovery"
+          ],
+          []
+        ],
+        [
+          "Connected application onboarding",
+          [
+            "Key objects",
+            "New application setup",
+            "Enrollment modes"
+          ],
+          [
+            "1.3",
+            "1.4"
+          ]
+        ],
+        [
+          "Disconnected application onboarding",
+          [
+            "Enrollment modes"
+          ],
+          [
+            "1.3",
+            "1.4"
+          ]
+        ],
+        [
+          "Integration Agent",
+          [
+            "AI agent",
+            "Architecture",
+            "Authentication and provisioning flows"
+          ],
+          []
+        ]
+      ]
+    ],
+    [
+      "Access Request System",
+      15,
+      [
+        [
+          "Access requests",
+          [
+            "Capabilities and types",
+            "Request and assignment flow",
+            "Fulfillment and revocation"
+          ],
+          [
+            "2.1",
+            "2.3",
+            "2.4"
+          ]
+        ],
+        [
+          "Request types",
+          [
+            "Supported requests"
+          ],
+          [
+            "2.1",
+            "2.3"
+          ]
+        ],
+        [
+          "Approval logic",
+          [
+            "Workflow-based approval",
+            "Create and manage workflows"
+          ],
+          [
+            "2.2"
+          ]
+        ],
+        [
+          "Application request setup",
+          [
+            "Settings",
+            "Inactive accounts",
+            "Request guardrails"
+          ],
+          [
+            "2.2"
+          ]
+        ],
+        [
+          "Saviynt Tasks",
+          [
+            "Fulfillment options",
+            "Auto and instant provisioning"
+          ],
+          [
+            "2.4"
+          ]
+        ],
+        [
+          "Email",
+          [
+            "Templates and notifications",
+            "Incoming and outgoing servers"
+          ],
+          [
+            "2.2"
+          ]
+        ],
+        [
+          "Intelligent Recommendations and peer groups",
+          [
+            "Dynamic peer groups",
+            "Settings",
+            "Recommendation job"
+          ],
+          []
+        ],
+        [
+          "Recommendations in access requests",
+          [
+            "Setup",
+            "How recommendations work"
+          ],
+          []
+        ],
+        [
+          "Just-in-Time Access",
+          [
+            "JITA",
+            "Benefits"
+          ],
+          []
+        ]
+      ]
+    ],
+    [
+      "Identity Lifecycle Policies",
+      9,
+      [
+        [
+          "Policy fundamentals",
+          [
+            "Lifecycle events",
+            "Rule types"
+          ],
+          [
+            "3.1"
+          ]
+        ],
+        [
+          "Technical Rules",
+          [
+            "Setup",
+            "Execution",
+            "Execution Trail"
+          ],
+          [
+            "3.2"
+          ]
+        ],
+        [
+          "User Update Rules",
+          [
+            "Setup",
+            "Execution",
+            "Repair rule-user mappings"
+          ],
+          [
+            "3.3"
+          ]
+        ]
+      ]
+    ],
+    [
+      "Access Certifications",
+      8,
+      [
+        [
+          "Certification fundamentals",
+          [
+            "Campaigns and value",
+            "Certification types",
+            "Campaign lifecycle"
+          ],
+          [
+            "5.1"
+          ]
+        ],
+        [
+          "Trust modeling",
+          [
+            "Framework",
+            "Signals and weights",
+            "Configuration"
+          ],
+          []
+        ],
+        [
+          "Certification recommendations",
+          [
+            "Access review recommendations"
+          ],
+          []
+        ],
+        [
+          "User Manager certification",
+          [
+            "Launch configuration",
+            "Execution"
+          ],
+          [
+            "5.2"
+          ]
+        ],
+        [
+          "Entitlement Owner certification",
+          [
+            "Launch configuration",
+            "Execution"
+          ],
+          [
+            "5.3"
+          ]
+        ],
+        [
+          "Application Owner certification",
+          [
+            "Launch configuration",
+            "Execution"
+          ],
+          [
+            "5.1"
+          ]
+        ],
+        [
+          "Campaign features",
+          [
+            "Reporting",
+            "Email",
+            "Tracking",
+            "Savi Copilot"
+          ],
+          [
+            "5.5"
+          ]
+        ]
+      ]
+    ],
+    [
+      "Saviynt Intelligence",
+      8,
+      [
+        [
+          "Intelligence overview",
+          [
+            "Business value",
+            "Duplicate identities",
+            "Role mining"
+          ],
+          []
+        ],
+        [
+          "Data Analyzer",
+          [
+            "Identity Cloud schema"
+          ],
+          []
+        ],
+        [
+          "Analytics",
+          [
+            "Control types",
+            "Setup",
+            "Use cases"
+          ],
+          [
+            "6.1",
+            "6.2",
+            "6.3",
+            "6.4"
+          ]
+        ],
+        [
+          "ISPM",
+          [
+            "Identity security challenges",
+            "Identity Security Posture Management"
+          ],
+          []
+        ]
+      ]
+    ],
+    [
+      "Admin Functions",
+      3,
+      [
+        [
+          "Transport",
+          [
+            "Transport function",
+            "Supported objects"
+          ],
+          []
+        ],
+        [
+          "Log Viewer",
+          [
+            "Features",
+            "Logging levels",
+            "Search scenarios"
+          ],
+          []
+        ]
+      ]
+    ]
+  ],
+  "rows": [
+    [
+      "1.1",
+      "Which outcome indicates an effective IGA implementation?",
+      "Appropriate access with lifecycle controls and auditable reviews",
+      [
+        "Permanent access for each employee",
+        "More standing privilege",
+        "Approval without accountability"
+      ],
+      "Governance controls access throughout the identity lifecycle and supports compliance.",
+      "iga"
+    ],
+    [
+      "1.1",
+      "Which identities can fall within modern IGA scope? Select all that apply.",
+      [
+        "Employees",
+        "Contractors",
+        "Machine or service identities"
+      ],
+      [
+        "Physical assets with no digital identity"
+      ],
+      "IGA governs human and non-human identities, not only employees.",
+      "igap"
+    ],
+    [
+      "1.1",
+      "A service identity does not require governance because it is not an employee.",
+      "False",
+      [
+        "True"
+      ],
+      "Machine identities can hold powerful access and still need oversight and ownership.",
+      "nhi"
+    ],
+    [
+      "1.2",
+      "Which tool gives authorized administrators read-only access to query the EIC database schema from the UI?",
+      "Data Analyzer",
+      [
+        "Workflow editor",
+        "Campaign List",
+        "Transport Import"
+      ],
+      "Data Analyzer supports querying existing data without a direct database connection.",
+      "analyzer"
+    ],
+    [
+      "1.2",
+      "What does the documented user_accounts relationship represent?",
+      "A mapping between users and accounts",
+      [
+        "A workflow approval history",
+        "A connector credential store",
+        "An entitlement catalog"
+      ],
+      "The schema example joins users through user_accounts to accounts.",
+      "schema"
+    ],
+    [
+      "1.3",
+      "An employee has one EIC user and accounts in two managed applications. Which is correct?",
+      "One user can be linked to multiple application accounts",
+      [
+        "Each account requires a separate HR user",
+        "The user and account objects are identical",
+        "The accounts must share a password"
+      ],
+      "The user is the identity record, while application accounts are associated target records.",
+      "model"
+    ],
+    [
+      "1.3",
+      "Which object contains parameters used to reach a target application?",
+      "Connection",
+      [
+        "Campaign",
+        "User Update Rule",
+        "SAV role"
+      ],
+      "A connection defines the target integration configuration.",
+      "model"
+    ],
+    [
+      "1.3",
+      "Which term describes a permission associated with a governed application?",
+      "Entitlement",
+      [
+        "Identity provider",
+        "Connection",
+        "User profile"
+      ],
+      "An entitlement represents access rather than the identity itself.",
+      "iga"
+    ],
+    [
+      "1.4",
+      "Which direction does reconciliation primarily move application data?",
+      "From the target into the governance platform",
+      [
+        "From the governance platform to grant target access",
+        "From approval to the email template",
+        "From the source database to an IdP assertion"
+      ],
+      "Reconciliation imports current state; provisioning changes target state.",
+      "import"
+    ],
+    [
+      "1.5",
+      "Where are scheduled import jobs managed?",
+      "Job Control Panel",
+      [
+        "Campaign List",
+        "Email Templates",
+        "SAV Role Users tab"
+      ],
+      "Job Control Panel manages import execution and history.",
+      "user"
+    ],
+    [
+      "2.1",
+      "In SAML SSO to Saviynt, what does the external identity provider do?",
+      "Authenticates the user and supplies the authentication assertion",
+      [
+        "Reconciles target entitlements",
+        "Executes provisioning jobs",
+        "Defines all ARS approval workflows"
+      ],
+      "EIC is the service provider; the IdP authenticates the user.",
+      "sso"
+    ],
+    [
+      "2.1",
+      "Saviynt can support more than one identity provider for SSO.",
+      "True",
+      [
+        "False"
+      ],
+      "The guide describes multiple IdPs and warns about duplicate usernames across them.",
+      "sso"
+    ],
+    [
+      "2.2",
+      "Which protocol is documented for the Okta-for-SSO integration?",
+      "SAML 2.0",
+      [
+        "SCIM 2.0",
+        "SMTP",
+        "SQL"
+      ],
+      "The Okta for SSO integration uses SAML authentication.",
+      "okta"
+    ],
+    [
+      "2.2",
+      "After configuring SAML SSO, what is a useful functional verification?",
+      "Sign in through the IdP and confirm successful access to EIC",
+      [
+        "Run detective SoD",
+        "Run account reconciliation",
+        "Check that an endpoint exists"
+      ],
+      "Validate the actual authentication and redirect, not just configuration presence.",
+      "sso"
+    ],
+    [
+      "2.3",
+      "What is the main purpose of a SAV role?",
+      "Control permissions inside the Saviynt platform",
+      [
+        "Bundle all target system access",
+        "Store an HR import feed",
+        "Define a target account password"
+      ],
+      "SAV roles regulate EIC features; governed access roles are different.",
+      "sav"
+    ],
+    [
+      "2.3",
+      "A help-desk administrator needs only password-reset features. Which is appropriate?",
+      "Assign platform permissions limited to the needed features",
+      [
+        "Grant unrestricted ROLE_ADMIN by default",
+        "Grant an unrelated target entitlement",
+        "Grant ownership of every security system"
+      ],
+      "SAV roles can restrict an administrator to a subset of EIC features.",
+      "sav"
+    ],
+    [
+      "2.4",
+      "Cloning an existing SAV role guarantees that all restrictions and settings are copied.",
+      "False",
+      [
+        "True"
+      ],
+      "The guide explicitly lists settings not copied, including home page and endpoint access.",
+      "sav"
+    ],
+    [
+      "2.4",
+      "Which naming convention is documented for SAV role names?",
+      "Uppercase letters",
+      [
+        "Lowercase letters only",
+        "Spaces required between words",
+        "Numbers only"
+      ],
+      "The guide requires uppercase and documents additional naming restrictions.",
+      "sav"
+    ],
+    [
+      "2.5",
+      "After adding or removing a user's SAV role, what should that user do for the documented change to take effect?",
+      "Log out and log in again",
+      [
+        "Run Analytics",
+        "Reimport target accounts",
+        "Launch a certification"
+      ],
+      "The user's EIC session needs to reflect the changed role assignment.",
+      "sav"
+    ],
+    [
+      "2.5",
+      "Which SAV role detail tab lets administrators add or remove users?",
+      "Users",
+      [
+        "Web Service Access",
+        "Transport History",
+        "Connections"
+      ],
+      "The Users tab is for managing role membership.",
+      "sav"
+    ],
+    [
+      "2.6",
+      "Which documented control can notify administrators about expiring SSL certificates?",
+      "SSL Certificate Expiry Notification",
+      [
+        "CampaignReminderJob",
+        "UserImportJob",
+        "RoleExportJob"
+      ],
+      "The administration guide describes this default analytics control and recommends a daily schedule.",
+      "cert"
+    ],
+    [
+      "2.6",
+      "Where can certificate uploads, edits and deletions be audited?",
+      "Audit Trail filtered to Certificate Management",
+      [
+        "Peer group scores",
+        "Campaign List",
+        "Request cart"
+      ],
+      "Certificate management actions are recorded as audit events.",
+      "cert"
+    ],
+    [
+      "3.1",
+      "Where should mismatched HR CSV column names be mapped before a manual user import?",
+      "Upload User Preview",
+      [
+        "Application request cart",
+        "SAV Role Users tab",
+        "Campaign launch configuration"
+      ],
+      "Map source fields to user attributes before selecting Import Now.",
+      "csv"
+    ],
+    [
+      "3.1",
+      "Which creation/update options are documented for a connected authoritative user import? Select all that apply.",
+      [
+        "Create only",
+        "Update only",
+        "Create and update"
+      ],
+      [
+        "Revoke all target access instead of importing"
+      ],
+      "Allow User Creation provides distinct choices for new and existing users.",
+      "user"
+    ],
+    [
+      "3.2",
+      "Which job imports users from a connected authoritative HR source?",
+      "User Import via a Connection (UserImportJob)",
+      [
+        "Application Data Import (account/access)",
+        "CampaignScheduleJob",
+        "RoleExportJob"
+      ],
+      "A configured authoritative-source connection is required.",
+      "user"
+    ],
+    [
+      "3.2",
+      "How does the documented Workday connector exchange information with Workday?",
+      "Through Workday web services APIs",
+      [
+        "Only by manual CSV upload",
+        "Through SAML assertions",
+        "Through an EIC campaign"
+      ],
+      "The Workday connector uses Workday's web services integration.",
+      "workday"
+    ],
+    [
+      "3.2",
+      "Which import capability is listed for the Workday connector?",
+      "Full User Import",
+      [
+        "Only certification imports",
+        "Only role export",
+        "Only disconnected account import"
+      ],
+      "The connector lists full user, account and access imports.",
+      "workday"
+    ],
+    [
+      "3.2",
+      "What is a supported purpose of Saviynt's ADP connector?",
+      "Import user information and lifecycle events",
+      [
+        "Replace the SAML IdP",
+        "Create access review campaigns from logs",
+        "Migrate configuration packages"
+      ],
+      "ADP supplies HR identity and lifecycle information.",
+      "adp"
+    ],
+    [
+      "3.2",
+      "What should precede the documented incremental Database user-import job?",
+      "A full user import",
+      [
+        "An entitlement owner campaign",
+        "A certificate expiry notification",
+        "A Transport import"
+      ],
+      "The database incremental import follows a baseline full import.",
+      "inc"
+    ],
+    [
+      "3.3",
+      "Which sequence is documented for manual CSV user import?",
+      "Upload and preview, map fields as needed, then Import Now",
+      [
+        "Approve a campaign, then upload",
+        "Run SSO, then map attributes",
+        "Provision target access, then import HR data"
+      ],
+      "The preview step validates field mappings before import.",
+      "csv"
+    ],
+    [
+      "3.3",
+      "After a successful CSV user import, where can the imported records be reviewed?",
+      "Admin > Identity Repository > Users",
+      [
+        "Admin > Transport > Export",
+        "Campaign List",
+        "Admin > SAV Roles"
+      ],
+      "User records are stored in the identity repository.",
+      "csv"
+    ],
+    [
+      "4.1",
+      "A home-grown application has no standard API. Can Saviynt still govern it?",
+      "Yes, through an appropriate supported disconnected or agent-based approach",
+      [
+        "No, only SCIM systems are supported",
+        "No, all governed applications need SAML",
+        "Only if all users hold ROLE_ADMIN"
+      ],
+      "Saviynt supports applications without standard integration protocols; the integration method depends on capabilities and configuration.",
+      "agent"
+    ],
+    [
+      "4.1",
+      "Which are distinct connector operations? Select all that apply.",
+      [
+        "Import accounts",
+        "Import access permissions",
+        "Provision or revoke access"
+      ],
+      [
+        "Assign SAML authentication metadata as an entitlement"
+      ],
+      "Connectors can expose reconciliation and target changes as separate capabilities.",
+      "workday"
+    ],
+    [
+      "4.3",
+      "Where is automatic user-account matching configured for imported application accounts?",
+      "Endpoint User Account Correlation Rule",
+      [
+        "Campaign Configuration",
+        "Connection history",
+        "Transport Import"
+      ],
+      "The correlation rule defines mapping fields used to link accounts to users.",
+      "model"
+    ],
+    [
+      "4.3",
+      "A target application has no out-of-the-box connector. What does the Connector Framework offer?",
+      "A way to develop a custom connector",
+      [
+        "A way to skip access governance",
+        "Only SSO for that target",
+        "Only manual certification"
+      ],
+      "The framework supports custom integrations for home-grown systems.",
+      "custom"
+    ],
+    [
+      "4.4",
+      "In a traditional file-based schema account upload, what supplies account and entitlement data?",
+      "CSV data with a SAV mapping file",
+      [
+        "SAML metadata and signing key",
+        "A campaign export and trust score",
+        "A workflow definition and SAV role"
+      ],
+      "The CSV carries data; the SAV file specifies mapping for schema upload.",
+      "import"
+    ],
+    [
+      "4.5",
+      "Every disconnected application must always be fulfilled manually because no automation exists.",
+      "False",
+      [
+        "True"
+      ],
+      "Modern agent-based integration can support automation for difficult-to-connect applications. Manual tasks remain valid where automation is not configured.",
+      "agent"
+    ],
+    [
+      "4.5",
+      "What is the Integration Agent intended to help with?",
+      "Onboarding applications with limited or absent standard integration interfaces",
+      [
+        "Replacing all identity providers",
+        "Removing every access review requirement",
+        "Creating only SAV role permissions"
+      ],
+      "The agent broadens integration coverage. Authentication and provisioning setup are application- and release-dependent.",
+      "agent"
+    ],
+    [
+      "5.1",
+      "An approved request was created using the Saviynt App for ServiceNow. Which platform performs fulfillment in this integration?",
+      "Saviynt",
+      [
+        "The IdP",
+        "The SMTP server",
+        "The ServiceNow request form alone"
+      ],
+      "ServiceNow supplies the request experience while Saviynt handles fulfillment.",
+      "sn"
+    ],
+    [
+      "5.1",
+      "Can ServiceNow also be managed as a target application for its own accounts and entitlements?",
+      "Yes, through the ServiceNow managed-app integration",
+      [
+        "No, it is only a request front end",
+        "Only via a SAV role",
+        "Only through campaign reminders"
+      ],
+      "Governing ServiceNow as a target is different from using it as a request interface.",
+      "snmanaged"
+    ],
+    [
+      "5.2",
+      "Which is an example of the official ARS access removal workflow use case?",
+      "Request removal of access with manager approval",
+      [
+        "Import employees from HR",
+        "Export analytics history",
+        "Renew an IdP certificate"
+      ],
+      "Saviynt publishes an access-removal workflow example using manager approval.",
+      "workflow"
+    ],
+    [
+      "5.3",
+      "What does an ARS approval workflow define?",
+      "How a request is routed and evaluated for approval",
+      [
+        "How target accounts are correlated",
+        "How SAML certificates are renewed",
+        "Which columns are imported from HR"
+      ],
+      "Workflow determines approval routing, not target connectivity.",
+      "workflow"
+    ],
+    [
+      "5.4",
+      "An application can be made requestable only to certain users.",
+      "True",
+      [
+        "False"
+      ],
+      "Endpoint Access Query can filter eligibility or visibility; this is also illustrated in the official guide.",
+      "request"
+    ],
+    [
+      "5.4",
+      "A request for an endpoint is already pending. Which documented configuration can prevent a second request for that endpoint?",
+      "Enable a request/task-in-flight restriction",
+      [
+        "Change the user's IdP",
+        "Run role mining",
+        "Enable a new certificate"
+      ],
+      "The documented flag blocks another request while an earlier request or task is in flight.",
+      "request"
+    ],
+    [
+      "5.5",
+      "An approval decision by itself proves that the target access change succeeded.",
+      "False",
+      [
+        "True"
+      ],
+      "Approval and fulfillment are separate; verify task completion and the target state.",
+      "sn"
+    ],
+    [
+      "5.6",
+      "What mechanism defines the content of request-event email notifications?",
+      "Email templates",
+      [
+        "Transport packages",
+        "Account correlation rules",
+        "SoD rulesets"
+      ],
+      "Templates provide notification content for the associated request, approval and task events.",
+      "email"
+    ],
+    [
+      "5.6",
+      "Which protocols are documented for receiving actionable email using Basic authentication? Select all that apply.",
+      [
+        "POP3",
+        "IMAP"
+      ],
+      [
+        "SCIM",
+        "SAML"
+      ],
+      "The documented Receive Email configuration supports POP3 and IMAP.",
+      "email"
+    ],
+    [
+      "5.6",
+      "Where is the documented outgoing email server configuration?",
+      "Admin > Settings > SMTP Configuration",
+      [
+        "Admin > Identity Repository > Accounts",
+        "Policies > Execution Trail",
+        "Transport > Export"
+      ],
+      "Email server settings include separate Send Email and Receive Email configuration.",
+      "email"
+    ],
+    [
+      "5.7",
+      "What helps Intelligent Recommendations identify suitable peer access?",
+      "Dynamic peer groups derived from identity and access-related attributes",
+      [
+        "A fixed list of all administrators",
+        "The SAML signing certificate",
+        "Only the last logged error"
+      ],
+      "Peer grouping identifies relevant access patterns and supports recommendations.",
+      "peer"
+    ],
+    [
+      "5.8",
+      "What information can accompany an access recommendation? Select all that apply.",
+      [
+        "Confidence information",
+        "Reasons for the recommendation"
+      ],
+      [
+        "The user's password",
+        "The IdP private key"
+      ],
+      "Reasons and confidence information help requesters and approvers make informed choices.",
+      "recommend"
+    ],
+    [
+      "5.8",
+      "A recommended entitlement is guaranteed to be automatically approved.",
+      "False",
+      [
+        "True"
+      ],
+      "Automated approvals depend on configured policies and thresholds; a recommendation alone is not an approval.",
+      "recommend"
+    ],
+    [
+      "5.9",
+      "What is the principal goal of Just-in-Time Access?",
+      "Grant access when needed and remove it afterward",
+      [
+        "Make temporary permissions permanent",
+        "Replace identity reconciliation",
+        "Eliminate all access requests"
+      ],
+      "JIT reduces standing privileges and exposure by limiting access duration.",
+      "jit"
+    ],
+    [
+      "5.9",
+      "Which is a JITA scenario?",
+      "Grant production access for a task and revoke it when no longer needed",
+      [
+        "Permanently assign administrator access to every operator",
+        "Import an employee record from HR",
+        "Change an authentication certificate"
+      ],
+      "JIT applies least privilege over time.",
+      "jitblog"
+    ],
+    [
+      "6.1",
+      "Which lifecycle situations should identity policies address? Select all that apply.",
+      [
+        "Joiner",
+        "Mover",
+        "Leaver"
+      ],
+      [
+        "Unrelated UI theme changes"
+      ],
+      "Policies help assign and revoke access as identity lifecycle events occur.",
+      "rules"
+    ],
+    [
+      "6.1",
+      "Which are examples of event-based rules described in the Policies chapter? Select all that apply.",
+      [
+        "Technical Rule",
+        "User Update Rule",
+        "Entitlement Update Rule"
+      ],
+      [
+        "Campaign reminder job"
+      ],
+      "The guide classifies these rules as event-based.",
+      "rules"
+    ],
+    [
+      "6.2",
+      "Which rule is mainly associated with automatic birthright access based on user conditions?",
+      "Technical Rule",
+      [
+        "User Import Job",
+        "Email History Job",
+        "Campaign Schedule Job"
+      ],
+      "Technical Rules are primarily used for zero-day/birthright access; that is not an exclusive definition of all triggers.",
+      "rules"
+    ],
+    [
+      "6.2",
+      "Which UI area helps troubleshoot rule runs and actions that did not execute as expected?",
+      "Execution Trail",
+      [
+        "SAML configuration",
+        "Campaign List",
+        "Certificate Management"
+      ],
+      "When enabled, Execution Trail captures rule execution, changed data and action results.",
+      "trail"
+    ],
+    [
+      "6.2",
+      "Which Execution Trail tab provides failed-action details and can offer re-execution?",
+      "Action Trail",
+      [
+        "Transport History",
+        "Access Query",
+        "Role Mining"
+      ],
+      "The Action Trail identifies failed rule actions and supports re-execution in the documented flow.",
+      "trail"
+    ],
+    [
+      "6.3",
+      "A user changes departments and old department access should be revoked by policy. Which rule is a natural fit?",
+      "User Update Rule",
+      [
+        "Certificate expiry control",
+        "Transport package",
+        "Role Export Job"
+      ],
+      "User Update Rules respond to configured user changes; review the trigger and action.",
+      "rules"
+    ],
+    [
+      "6.3",
+      "Which feature repairs rule-to-user associations?",
+      "Repair Rule to User mappings / rule retrofit",
+      [
+        "Transport Export",
+        "Data Analyzer export",
+        "Campaign reconfiguration"
+      ],
+      "Rule retrofit repairs rule-user mappings when enabled.",
+      "retrofit"
+    ],
+    [
+      "6.3",
+      "What must be enabled for the documented rule retrofit option to be available?",
+      "Enable rule retrofit (repair rule to user mappings) in Rules settings",
+      [
+        "Enable all application requests",
+        "Disable Job Control Panel",
+        "Enable SSO for multiple IdPs"
+      ],
+      "The guide says the feature is disabled by default and must be enabled.",
+      "retrofit"
+    ],
+    [
+      "6.3",
+      "Which job supports scheduled rule retrofit in the documented UI?",
+      "RetroFitJob (Utility), Retrofit Type Rule",
+      [
+        "CampaignScheduleJob",
+        "UserImportJob",
+        "EmailHistoryJob"
+      ],
+      "The job can select specific rules or all rules once enabled.",
+      "retrofit"
+    ],
+    [
+      "7.1",
+      "How do campaigns relate to certifications?",
+      "A campaign groups certifications and manages their scope and progress",
+      [
+        "A certification defines an HR connector",
+        "A campaign is a target account",
+        "A campaign is an SSO assertion"
+      ],
+      "A campaign can contain multiple certifications for a selected scope and set of certifiers.",
+      "campaigns"
+    ],
+    [
+      "7.1",
+      "What can a revoke decision generate when task creation is configured and the certification is locked?",
+      "A task to revoke the relevant access",
+      [
+        "A new authoritative employee record",
+        "An IdP assertion",
+        "A new duplicate identity"
+      ],
+      "The decision may create a provisioning action; actual target removal requires successful fulfillment.",
+      "campaigns"
+    ],
+    [
+      "7.1",
+      "Which job supports certification launch from a User Update Rule with the relevant launch action?",
+      "LaunchCertificationFromRuleJob",
+      [
+        "CampaignReminderJob",
+        "UserImportJob",
+        "RoleExportJob"
+      ],
+      "The job is documented as creating a campaign for a matching User Update Rule with launch certification as an action.",
+      "cjobs"
+    ],
+    [
+      "7.2",
+      "What does intelligent certification trust modeling summarize?",
+      "Multiple risk signals combined into a weighted assessment",
+      [
+        "Only the number of endpoints",
+        "Only a password-strength score",
+        "Only the number of user accounts"
+      ],
+      "Weighted signals provide evidence to aid access review decisions.",
+      "trust2"
+    ],
+    [
+      "7.2",
+      "Organizations can adjust signal weights in the documented trust model.",
+      "True",
+      [
+        "False"
+      ],
+      "Saviynt describes configurable weights aligned with governance policies.",
+      "trust"
+    ],
+    [
+      "7.3",
+      "How should a certifier use a trust score and accompanying explanation?",
+      "As evidence to support an informed access-review decision",
+      [
+        "As proof that access has already been removed",
+        "As a replacement for all review obligations",
+        "As the user's authentication credential"
+      ],
+      "Recommendations help reviewers; they are not unconditional proof that access is appropriate.",
+      "trust"
+    ],
+    [
+      "7.4",
+      "Which campaign reviews a manager's direct reports and their access?",
+      "User Manager",
+      [
+        "Entitlement Owner",
+        "Application Owner",
+        "Role Owner"
+      ],
+      "The manager can review employment status, base accounts, access and roles of direct reports.",
+      "campaigns"
+    ],
+    [
+      "7.5",
+      "Which can be within an Entitlement Owner review? Select all that apply.",
+      [
+        "Entitlement ownership",
+        "Accounts associated with the entitlement",
+        "Child entitlements"
+      ],
+      [
+        "The unrelated IdP signing key"
+      ],
+      "The owner reviews entitlement ownership and associated access.",
+      "campaigns"
+    ],
+    [
+      "7.6",
+      "An endpoint owner needs to review access associated with the application. Which campaign type fits?",
+      "Application Owner",
+      [
+        "User Manager",
+        "Role Owner",
+        "Service Account"
+      ],
+      "Application Owner is an endpoint/application-centered campaign type.",
+      "campaigns"
+    ],
+    [
+      "7.7",
+      "Which job sends configured campaign reminders to certifiers?",
+      "CampaignReminderJob",
+      [
+        "UserImportJob",
+        "RetroFitJob",
+        "RoleExportJob"
+      ],
+      "The campaign reminder job uses the campaign's selected notification configuration.",
+      "cjobs"
+    ],
+    [
+      "7.7",
+      "What is Savi Copilot intended to do in certifications?",
+      "Assist reviewers with recommendations and supported automated decisions",
+      [
+        "Replace all certifiers in every configuration",
+        "Import authoritative employee records",
+        "Create all endpoint connectors"
+      ],
+      "Copilot assists decisions; actual automation depends on configured policies and availability.",
+      "trust"
+    ],
+    [
+      "8.1",
+      "Why identify duplicate identities?",
+      "Improve identity data quality and avoid fragmented governance records",
+      [
+        "Increase duplicate permissions",
+        "Remove the need for correlation",
+        "Replace certificate management"
+      ],
+      "Duplicate identity management addresses inconsistent or redundant records.",
+      "dup"
+    ],
+    [
+      "8.1",
+      "What is the purpose of role mining?",
+      "Analyze access patterns to identify candidate roles or common access groupings",
+      [
+        "Analyze password hashes",
+        "Renew IdP certificates",
+        "Configure the SMTP server"
+      ],
+      "Access patterns inform role design; candidate roles still need governance.",
+      "mining"
+    ],
+    [
+      "8.2",
+      "Data Analyzer provides unrestricted database update access.",
+      "False",
+      [
+        "True"
+      ],
+      "The guide describes the Data Analyzer interface as read-only.",
+      "analyzer"
+    ],
+    [
+      "8.2",
+      "Which feature access is documented for a custom SAV role to use Data Analyzer?",
+      "Admin: Data Analyzer",
+      [
+        "Request Access for Others",
+        "Campaign Reminder",
+        "Transport Owners"
+      ],
+      "The feature requires an appropriate platform permission.",
+      "analyzer"
+    ],
+    [
+      "8.3",
+      "What does the documented analytics Preview operation validate?",
+      "Query syntax and a sample of the returned records",
+      [
+        "Every action's required columns",
+        "Every possible future query result",
+        "Whether all tasks are completed"
+      ],
+      "Preview is not a full action validation; Create performs further validation.",
+      "analytics"
+    ],
+    [
+      "8.3",
+      "Before actionable analytics creates a remediation task, what does Saviynt recommend checking?",
+      "Whether an equivalent pending task already exists",
+      [
+        "Whether another query can create a duplicate task",
+        "Whether every filter has been removed",
+        "Whether a new SAML certificate exists"
+      ],
+      "Avoid generating duplicate tasks when remediation is already pending.",
+      "analytics"
+    ],
+    [
+      "8.3",
+      "Which analytics approach is recommended for new requirements in the reviewed administration guide?",
+      "Elasticsearch-based analytics",
+      [
+        "Always non-Elastic analytics",
+        "Queries that select all columns",
+        "Queries without result filters"
+      ],
+      "The guide recommends Elasticsearch-based analytics and efficient queries for new use cases.",
+      "analytics"
+    ],
+    [
+      "8.4",
+      "Which risks can ISPM help identify by correlating identities, access and resources? Select all that apply.",
+      [
+        "Excessive access",
+        "Toxic access combinations",
+        "Risky privilege escalation paths"
+      ],
+      [
+        "Unrelated display preferences"
+      ],
+      "Posture visibility helps identify and prioritize identity-related risk.",
+      "posture"
+    ],
+    [
+      "8.4",
+      "Identifying a risky access path proves that the underlying access has already been remediated.",
+      "False",
+      [
+        "True"
+      ],
+      "Detection and remediation are separate steps; verify the corrective action.",
+      "posture"
+    ],
+    [
+      "9.1",
+      "What is the purpose of Saviynt Transport?",
+      "Move supported configurations between EIC environments",
+      [
+        "Move employees between HR departments",
+        "Authenticate through an IdP",
+        "Create a peer group"
+      ],
+      "Transport reuses supported objects such as workflows, roles, connections and security systems.",
+      "transport"
+    ],
+    [
+      "9.1",
+      "Which are documented examples of transportable configuration objects? Select all that apply.",
+      [
+        "Security systems",
+        "Connections",
+        "Workflows"
+      ],
+      [
+        "All target-system passwords without restrictions"
+      ],
+      "Transport supports these objects; verify the complete list and dependencies for your release.",
+      "transport"
+    ],
+    [
+      "9.1",
+      "When can transported owner/member mappings be created in the destination?",
+      "When the referenced users already exist there",
+      [
+        "Only after all destination users are deleted",
+        "Only after a certificate expires",
+        "Regardless of whether the users exist"
+      ],
+      "The guide states that owner/member mapping depends on those users already existing in the target environment.",
+      "transport"
+    ],
+    [
+      "9.1",
+      "A Transport import request is awaiting approval. Which is correct?",
+      "The configured import approval is still pending",
+      [
+        "All imported objects are already active",
+        "The package has necessarily failed",
+        "The destination users have been removed"
+      ],
+      "The documented flow requires import approval; history/status shows progress.",
+      "transport"
+    ],
+    [
+      "9.2",
+      "Which view is intended for technical messages used in troubleshooting application behavior?",
+      "Log Viewer",
+      [
+        "Role Mining",
+        "Endpoint Access Query",
+        "Campaign List"
+      ],
+      "Application logs include details such as the class, thread and log level.",
+      "logs"
+    ],
+    [
+      "9.2",
+      "Which view identifies who created, modified or deleted an object and when?",
+      "Audit Trail",
+      [
+        "Role Mining",
+        "Peer Groups",
+        "Access Request cart"
+      ],
+      "Audit logs record user actions and associated timestamps.",
+      "logs"
+    ],
+    [
+      "9.2",
+      "Which listed logging level has the highest severity in the EIC administration guide?",
+      "Error",
+      [
+        "Warning",
+        "Debug",
+        "Info"
+      ],
+      "The guide identifies Error as the highest severity.",
+      "logs"
+    ],
+    [
+      "2.1",
+      "Your company has two SAML identity providers for EIC. Which actions help ensure the documented login configuration is reliable? Select two.",
+      [
+        "Ensure usernames are unique across the configured IdPs",
+        "Validate an actual login through the intended IdP"
+      ],
+      [
+        "Run an entitlement import to activate SAML",
+        "Assign every user ROLE_ADMIN to avoid login conflicts"
+      ],
+      "The administration guide describes multiple IdPs, username conflict avoidance, and verification through the external IdP login.",
+      "sso",
+      "sc"
+    ],
+    [
+      "3.3",
+      "An HR system exports a CSV and no direct integration is configured. Some column headings do not match Saviynt attributes. Which steps are appropriate? Select two.",
+      [
+        "Review and map the fields in Upload User Preview",
+        "Select Import Now and inspect the resulting user import summary"
+      ],
+      [
+        "Configure an access review instead of the HR import",
+        "Use Application Data Import (Access) to map employee columns"
+      ],
+      "The documented manual user import includes field mapping before import and a summary afterward.",
+      "csv",
+      "sc"
+    ],
+    [
+      "5.8",
+      "An approver is evaluating an entitlement request with an intelligent recommendation. Which information can support the decision? Select two.",
+      [
+        "The recommendation's confidence information",
+        "The explanation of why the recommendation was generated"
+      ],
+      [
+        "Assume a recommendation proves access has already been provisioned",
+        "Treat every recommendation as mandatory automatic approval"
+      ],
+      "Recommendations provide evidence for approval decisions; automated decisions depend on configured policies.",
+      "recommend",
+      "sc"
+    ],
+    [
+      "6.2",
+      "A configured lifecycle rule ran but an expected action failed. Which steps are relevant in the documented Execution Trail feature when enabled? Select two.",
+      [
+        "Inspect execution details for the rule and affected user",
+        "Inspect the Action Trail and use Re-execute for a supported failed action"
+      ],
+      [
+        "Rotate the IdP signing certificate to repair rule mappings",
+        "Treat the failed action as a completed provisioning task"
+      ],
+      "Execution Trail captures rule and action failures and supports troubleshooting and re-execution where available.",
+      "trail",
+      "sc"
+    ],
+    [
+      "7.2",
+      "A certifier is reviewing access flagged by intelligent certification. Which are consistent with Saviynt's trust model? Select two.",
+      [
+        "Consider the underlying risk signals and their explanation",
+        "Use signal weights configured according to governance policy"
+      ],
+      [
+        "Assume every flagged item must be rejected regardless of configuration",
+        "Treat the trust score as proof that access has been revoked"
+      ],
+      "Trust modeling combines risk signals into a weighted score to assist decisions. Actual reviewer actions and fulfillment are distinct.",
+      "trust",
+      "sc"
+    ],
+    [
+      "9.1",
+      "An administrator is migrating EIC configuration to another environment using Transport. Which statements are supported? Select two.",
+      [
+        "Supported configuration objects can be reused in another environment",
+        "Owner and member mappings depend on the corresponding users existing in the destination"
+      ],
+      [
+        "All target access is automatically reprovisioned by the migration",
+        "Every import bypasses approval"
+      ],
+      "Transport migrates supported configuration; user mappings and import approval depend on the documented conditions.",
+      "transport",
+      "sc"
+    ]
+  ],
+  "limitations": [
+    "Printed question counts sum to 83 although the guide states 70; no current official weighting is inferred.",
+    "Exact ServiceNow discovery steps, current enrollment-mode details, Integration Agent authentication/provisioning flow and recommendation job setup need current lab/documentation confirmation. They are not asserted as verified.",
+    "New items are original study questions grounded in the linked evidence; existing legacy questions are not all independently revalidated."
+  ]
+}

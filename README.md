@@ -1,64 +1,38 @@
 # SCIP Study Hub — SAVIGA-C01
 
-Interactive study hub for the **Saviynt Certified IGA Professional** exam, built directly from
-Saviynt's official Exam Preparation Guide.
-
 **Live site:** https://mkheira1923.github.io/scip-study-hub/
 
-## What's in it
+Independent study aid for the Saviynt Certified IGA Professional exam. Updated December 9, 2026, in the existing application.
 
-- **The blueprint, verbatim** — all 6 sections, 28 objectives and 95 numbered sub-topics reproduced
-  exactly as Saviynt publishes them, plus their three official sample questions
-- **Study material for every objective** — 171 key facts with the exact UI paths, job names and
-  configuration values, each with its common trap and a hands-on drill
-- **210 practice questions**, every one tagged to its objective, with an explanation and a source
-- **146 flashcards** across all 28 objectives
-- **Per-section quizzes** that report by *objective* — a wrong answer tells you to reread 1.3
-  Application Onboarding, not just "section 1"
-- **Full mock exam to spec** — 70 questions drawn to the official 15/15/10/10/15/5 weighting,
-  2-hour clock, question navigator with flagging, scored on the real 50–500 scale with a 350 pass mark
-- **SailPoint bridge** — 28 concepts explained then mapped side by side, with the place each
-  analogy breaks down
-- **Corrections page** — 12 documented factual errors circulating in third-party material
-- Glossary, 20 sources, light/dark, works offline, progress saved in your browser
+## December 2026 enhancement
 
-## The blueprint
+- Current official preparation-guide checklist: nine sections and 44 objectives.
+- 95 new original, source-linked practice questions (including True/False, multiple response and six multiple-response scenarios) and 95 additional flashcards.
+- Earlier six-section bank retained as supplemental material: 204 active earlier questions and 146 earlier flashcards. Six older questions were retired from active practice; they remain in the embedded data for audit.
+- Total: 299 active practice questions, 241 flashcards.
+- Current practice mock: 70 questions, two hours, all nine current sections represented. This is an **unofficial mix**, not an exact exam weighting or score prediction.
+- Mixed current practice, missed-question and unattempted-question review, explanations after quizzes and mocks, randomized option order, existing section-level practice, and preserved local progress.
+- Earlier SoD material remains useful supplemental study. The current outline is not exhaustive.
+- Original interface, dark/light mode, study pages, glossary and SailPoint bridge retained.
 
-| # | Section | Questions | Weight |
-|---|---|---|---|
-| 01 | Building Identity Warehouse | 15 | 21.4% |
-| 02 | Access Request System (ARS) | 15 | 21.4% |
-| 03 | Rules and Policies *(detailed heading: Rules Engineering)* | 10 | 14.3% |
-| 04 | Segregation of Duties (SoDs) | 10 | 14.3% |
-| 05 | Attestation *(detailed heading: Access Reviews)* | 15 | 21.4% |
-| 06 | Analytics | 5 | 7.1% |
-| | **Total** | **70** | |
+## Official exam guide
 
-SAVIGA-C01 · 70 questions · 120 minutes · scaled 50–500 · pass at 350 · ProctorU · L100 training required.
+[Current SCIP certification page](https://saviynt.com/certification-saviynt-certified-iga-professional)
 
-## Two things worth knowing
+[2026 edition of the SCIP Exam Preparation Guide](https://saviynt.com/hubfs/Saviynt%20Certified%20IGA%20Professional%20%28SCIP%29%20Exam%20Preparation%20Guide%20-%202026%20Edition%20%284%29.pdf?hsLang=en)
 
-**Segregation of Duties is a trap.** The L100 training has no SoD module and no SoD lab, yet SoD is
-10 exam questions with 6 objectives and 23 sub-topics. Section 4 here is written to close that gap.
+The current publicly linked guide states 70 questions, 120 minutes, a reported score of 0–100 and a minimum score of 70. It lists multiple choice, multiple response, True/False and scenario-based question types. The printed section counts total 83 rather than the stated 70; exact weights have not been inferred. Confirm the guide revision applicable to your own reservation with Saviynt University if uncertain.
 
-**Two facts in circulation are stale.** The exam moved from Examity to **ProctorU**, and
-**Scenario-Based** questions were added as a third question type — the 2021 edition of the blueprint
-lists only two.
+## Evidence and limitations
 
-## Sources
+`refresh-2026.json` records the new original questions, source links and objective crosswalk. Official product pages, connector references and the reviewed February 2026 EIC Administration Guide sections support the additions. No private training PDF is newly published. Page locators on administration-guide items refer to that reviewed edition; exact UI paths can vary by release.
 
-Anchored to the official [SCIP Exam Preparation Guide](https://saviynt.com/hubfs/Saviynt%20Certified%20IGA%20Professional%20(SCIP)%20Exam%20Preparation%20Guide%20(1).pdf?hsLang=en),
-the Saviynt IGA L100 training materials, the [EIC Administration Guide](https://docs.saviyntcloud.com/),
-[Saviynt's REST API reference](https://developers.saviynt.com/), and
-[Saviynt's own Terraform provider](https://github.com/Saviynt/terraform-provider-saviynt).
-Full list with provenance notes on the Sources page.
+The earlier bank is retained but not fully independently revalidated. Version-dependent or insufficiently supported details (including precise application-discovery/ServiceNow discovery steps, enrollment modes, integration-agent authentication/provisioning and recommendation-job setup) are checklist items rather than invented scored answers. No exam dumps are used in the new bank.
 
-Where a fact could not be verified from an official source, the app says so rather than guessing.
-Where Saviynt's own documents disagree, both readings are shown.
+## Running the application
 
-Not affiliated with or endorsed by Saviynt. Study aid only.
+Open `index.html` in a browser or serve it with a static host. The study application has no external runtime dependencies; evidence links open their respective sources. Existing progress stays in browser local storage using the original storage key.
 
-## Running it
+## Checks
 
-One self-contained HTML file. No dependencies, no build step, no network calls.
-Open `index.html` in any browser, or serve the folder with anything static.
+JavaScript syntax and simulated application logic were checked, including 150 random mock draws, unique questions, coverage of all nine sections, correct-answer remapping, progress migration, mixed/missed/unattempted review, scoring, and duplicate-submission prevention. These checks are not a full real-browser or content certification test.
