@@ -1725,6 +1725,96 @@
       ],
       "The guide identifies Error as the highest severity.",
       "logs"
+    ],
+    [
+      "2.1",
+      "Your company has two SAML identity providers for EIC. Which actions help ensure the documented login configuration is reliable? Select two.",
+      [
+        "Ensure usernames are unique across the configured IdPs",
+        "Validate an actual login through the intended IdP"
+      ],
+      [
+        "Run an entitlement import to activate SAML",
+        "Assign every user ROLE_ADMIN to avoid login conflicts"
+      ],
+      "The administration guide describes multiple IdPs, username conflict avoidance, and verification through the external IdP login.",
+      "sso",
+      "sc"
+    ],
+    [
+      "3.3",
+      "An HR system exports a CSV and no direct integration is configured. Some column headings do not match Saviynt attributes. Which steps are appropriate? Select two.",
+      [
+        "Review and map the fields in Upload User Preview",
+        "Select Import Now and inspect the resulting user import summary"
+      ],
+      [
+        "Configure an access review instead of the HR import",
+        "Use Application Data Import (Access) to map employee columns"
+      ],
+      "The documented manual user import includes field mapping before import and a summary afterward.",
+      "csv",
+      "sc"
+    ],
+    [
+      "5.8",
+      "An approver is evaluating an entitlement request with an intelligent recommendation. Which information can support the decision? Select two.",
+      [
+        "The recommendation's confidence information",
+        "The explanation of why the recommendation was generated"
+      ],
+      [
+        "Assume a recommendation proves access has already been provisioned",
+        "Treat every recommendation as mandatory automatic approval"
+      ],
+      "Recommendations provide evidence for approval decisions; automated decisions depend on configured policies.",
+      "recommend",
+      "sc"
+    ],
+    [
+      "6.2",
+      "A configured lifecycle rule ran but an expected action failed. Which steps are relevant in the documented Execution Trail feature when enabled? Select two.",
+      [
+        "Inspect execution details for the rule and affected user",
+        "Inspect the Action Trail and use Re-execute for a supported failed action"
+      ],
+      [
+        "Rotate the IdP signing certificate to repair rule mappings",
+        "Treat the failed action as a completed provisioning task"
+      ],
+      "Execution Trail captures rule and action failures and supports troubleshooting and re-execution where available.",
+      "trail",
+      "sc"
+    ],
+    [
+      "7.2",
+      "A certifier is reviewing access flagged by intelligent certification. Which are consistent with Saviynt's trust model? Select two.",
+      [
+        "Consider the underlying risk signals and their explanation",
+        "Use signal weights configured according to governance policy"
+      ],
+      [
+        "Assume every flagged item must be rejected regardless of configuration",
+        "Treat the trust score as proof that access has been revoked"
+      ],
+      "Trust modeling combines risk signals into a weighted score to assist decisions. Actual reviewer actions and fulfillment are distinct.",
+      "trust",
+      "sc"
+    ],
+    [
+      "9.1",
+      "An administrator is migrating EIC configuration to another environment using Transport. Which statements are supported? Select two.",
+      [
+        "Supported configuration objects can be reused in another environment",
+        "Owner and member mappings depend on the corresponding users existing in the destination"
+      ],
+      [
+        "All target access is automatically reprovisioned by the migration",
+        "Every import bypasses approval"
+      ],
+      "Transport migrates supported configuration; user mappings and import approval depend on the documented conditions.",
+      "transport",
+      "sc"
     ]
   ],
   "limitations": [
